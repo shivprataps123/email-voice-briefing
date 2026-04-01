@@ -1,0 +1,37 @@
+{
+    "manifest_version": 3,
+    "name": "Email Voice Briefing",
+    "version": "1.0.0",
+    "description": "Listen to your email summaries - hands-free email triage",
+    "permissions": [
+        "storage",
+        "identity",
+        "alarms"
+    ],
+    "host_permissions": [
+        "https://www.googleapis.com/*"
+    ],
+    "action": {
+        "default_popup": "src/popup/popup.html",
+        "default_icon": {
+            "16": "public/icons/icon16.png",
+            "48": "public/icons/icon48.png",
+            "128": "public/icons/icon128.png"
+        }
+    },
+    "background": {
+        "service_worker": "src/background/index.js",
+        "type": "module"
+    },
+    "icons": {
+        "16": "public/icons/icon16.png",
+        "48": "public/icons/icon48.png",
+        "128": "public/icons/icon128.png"
+    },
+    "oauth2": {
+        "client_id": "YOUR_CLIENT_ID_HERE.apps.googleusercontent.com",
+        "scopes": [
+            "https://www.googleapis.com/auth/gmail.readonly"
+        ]
+    }
+}
